@@ -22,7 +22,6 @@ add mod 3D Grass in gta vice extended https://www.gtainside.com/en/vicecity/mods
 
 add mod Real Traffic for gta vice extended https://www.mixmods.com.br/2022/04/real-traffic-fix/
 
-add mod Rosenberg's Audio Fix for gta vice extended https://www.gtagarage.com/mods/show.php?id=22234
 
 add mod Ped Speech Patch for gta vice extended https://gtaforums.com/topic/817075-ped-speech-patch-gta-vc/
 
