@@ -22,7 +22,4 @@ add mod 3D Grass in gta vice extended https://www.gtainside.com/en/vicecity/mods
 
 add mod Real Traffic for gta vice extended https://www.mixmods.com.br/2022/04/real-traffic-fix/
 
-
-add mod Ped Speech Patch for gta vice extended https://gtaforums.com/topic/817075-ped-speech-patch-gta-vc/
-
 add mod Realistic footprints in gta vice extended https://libertycity.net/files/gta-vice-city/125620-realistichnye-sledy-ot-nog.html
